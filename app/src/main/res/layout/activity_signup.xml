@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Create Account" android:textSize="24sp" android:textStyle="bold"
+            android:paddingBottom="12dp"/>
+        <EditText android:id="@+id/etUsername" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Username"
+            android:inputType="text" android:singleLine="true"/>
+        <EditText android:id="@+id/etPassword" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Password"
+            android:inputType="textPassword"/>
+        <EditText android:id="@+id/etConfirm" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Confirm Password"
+            android:inputType="textPassword"/>
+        <Spinner android:id="@+id/spRollNo" android:layout_width="match_parent"
+            android:layout_height="48dp" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etDate" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Registration Date (dd/mm/yyyy)"
+            android:focusable="false" android:clickable="true" android:inputType="none"/>
+        <Button android:id="@+id/btnSignUp" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:text="SIGN UP"/>
+        <Button android:id="@+id/btnView" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="View saved records"/>
+        <Button android:id="@+id/btnCrash" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Test Crash"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SignUp App</string>
+    <string-array name="roll_numbers">
+        <item>Select Roll No</item>
+        <item>BCS-001</item>
+        <item>BCS-002</item>
+        <item>BCS-003</item>
+        <item>BCS-004</item>
+        <item>BCS-005</item>
+    </string-array>
+</resources>
