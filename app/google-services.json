@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "283811226425",
+    "project_id": "signupapp-bf4fb",
+    "storage_bucket": "signupapp-bf4fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:283811226425:android:90579bc93c0217d337bee8",
+        "android_client_info": {
+          "package_name": "com.example.signupapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQv3s3taqYQw1CBnNUyCada1OvYZlwhVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
